@@ -35,7 +35,12 @@ function resumegifs() {
         x[i].src = x[i].src.slice(0, -3) + 'png' ;}
     }
 }
+//Runs at startup to check if the stored data is set to freeze or unfreeze gifs, reduced motion flag added to check.
 (function(){
+    const isReduced = window.matchMedia(`(prefers-reduced-motion: reduce)`) === true || window.matchMedia(`(prefers-reduced-motion: reduce)`).matches === true;
+    if(!!isReduced){
+        setGif('freezegif');
+    }
     if(localStorage.getItem('freeze')==='"freezegif"'){
         var x = document.querySelectorAll('.freeze img, img.freeze');
         for(var i=0; i<x.length; i++) {
@@ -45,4 +50,5 @@ function resumegifs() {
         for(var i=0; i<x.length; i++) {
             x[i].src = x[i].src.slice(0, -3) + 'gif' ;}
     }
+    
 })();

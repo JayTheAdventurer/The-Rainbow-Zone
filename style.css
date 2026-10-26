@@ -78,8 +78,8 @@ body{
     background: var(--bg-img) no-repeat fixed;
     background-color: var(--bg-color);
     background-size: cover;
+    -webkit-background-size: cover;
     font-family: var(--primary-font);
-    line-height: 1.5;
     margin: 0px;
     cursor: url(https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/cursor.gif), auto !important;
 
@@ -781,6 +781,13 @@ footer p{
 }
 
 /*Rules*/
+@media screen and (prefers-reduced-motion: reduce) {
+ .topmenu, .textwave{
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
 
   @media only screen and (max-width:1115px){
 
