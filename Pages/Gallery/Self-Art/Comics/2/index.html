@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        
+
+        <meta property="og:title" content="2 - The Rainbow Zone"> 
+        <meta property="og:description" content="Comics that we've made!"> 
+        <meta property="og:image" content="Assets/Rainbow/rainbow button 256.gif"> 
+        <meta property="og:image:type" content="image/gif">
+        <meta property="og:image:width" content="256">
+        <meta property="og:image:height" content="256">
+        <meta property="og:image:alt" content="Rainbow gradient scroll"> 
+        <meta property="og:url" content="therainbowzone.com"> 
+        <meta property="og:type" content="website"> 
+        <title>2 - ⋒★The Rainbow Zone★⋒</title>
+        <link href="https://jaytheadventurer.github.io/The-Rainbow-Zone/style.css" rel="stylesheet" type="text/css" media="all">
+        <link rel="icon" type="gif" href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Rainbow/rainbow_sona_nobg.gif">
+    </head>
+
+    <body>
+        <!--Header Starts-->
+        <div id="headerlinks">
+                
+                <noscript>
+                    <p style="text-align: center;">This main menu uses JS to display the navigation on all pages, so it is easy to update. 
+                    Use the <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Sitemap/index.html">sitemap</a> to navigate if you have JS disabled.</p>
+                </noscript>
+            </div>
+
+        <div class="solo-sidebar"> <!--Solo Sidebar Starts begins-->
+            <div class="contentbox">  <!--Content Box begins-->
+
+                <div class="innerbox"><!--disability menu starts-->
+                    <div class="buttonstyle">
+                        <button id="switch" onclick="toggleTheme()">Switch Theme</button>
+                        <button onclick="saturationAdjust()">Greyscale</button>
+                        <button onclick="saturationColor()">Color</button>
+                        <script src="https://jaytheadventurer.github.io/The-Rainbow-Zone/saturation.js"></script>
+                        <script src="https://jaytheadventurer.github.io/The-Rainbow-Zone/disabilityMenu.js"></script>
+                    </div>
+                    
+                
+                    <div class="centerbutton">
+                        <div class="buttonstyle freeze">
+                            <img style="margin-right: 5px;" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/heart.gif" alt="">
+                            <button onclick="freezegifs()">pause gifs</button>
+                            <button onclick="resumegifs()">play gifs</button>
+                            <img style="margin-left: 5px;" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/heart.gif" alt="">
+                        </div>
+                    </div>
+                </div><!--disability menu ends-->
+                
+                <div class="innerbox"> <!--Box 1 begins-->
+
+                    <!--
+                    <div style="border: 2px solid white;" class="gallerybox">
+                        <div class="imgbox">
+                            <img onclick="enlargeImg(this)" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Gallery/Comics/" alt="">
+                            <p id="hiddentxt">Click to enlarge and close</p>
+                            <div class="artcredit">
+                                <img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/" alt="">
+                                <p>Made By </p>
+                            </div>
+                        </div>
+                        <div class="chatbox">
+                            <div class="framecontainer">
+                                <img class="freeze" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/" alt="">
+                            </div>
+                            <div class="arttxt">
+                                <p></p>
+                            </div>
+                        </div>
+                    </div>
+                    -->
+                    
+
+
+                    <div style="border: 2px solid white;" class="gallerybox">
+                        <div class="imgbox">
+                            <img onclick="enlargeImg(this)" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Gallery/Comics/headmate_comic_2.png" alt="">
+                            <p id="hiddentxt">Click to enlarge and close</p>
+                            <div class="artcredit">
+                                <img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/jay_icon.png" alt="">
+                                <p>Made By Jay</p>
+                            </div>
+                        </div>
+                        <div class="chatbox">
+                            <div class="framecontainer">
+                                <img class="freeze" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/bluestar_talking_icon_128_frame.gif" alt="">
+                            </div>
+                            <div class="arttxt">
+                                <p>Why steal my food?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="navigation">
+                        <button><a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Comics/1/index.html"><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/arrow double L alt.png" alt=""></a></button>
+                        <button><a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Comics/1/index.html"><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/arrow L alt.png" alt=""></a></button>
+                        <button><a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Comics/Archive/index.html">Archive</a></button>
+                        <button><a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Comics/3/index.html"><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/arrow R alt.png" alt=""></a></button>
+                        <button><a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Comics/index.html"><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/arrow double R alt.png" alt=""></a></button>
+
+                    </div>
+
+                    
+                </div> <!--Box 1 ends-->
+            </div><!--Contentbox ends-->
+        </div><!--Solo Sidebar ends-->
+
+        <style>
+            .navigation button{background-color: var(--link--visited); text-align: center;  padding: 5px; cursor: pointer; border-color: var(--text--footer); border-radius: 7px;}
+            .navigation a{ color: #c3e6fd; text-decoration: none; font-family: 'PixelifySans'; font-size: 25px; font-weight: 900; text-shadow: -1px -1px 0 #3a8381, 1px -1px 0 #3a8381,-1px 1px 0 #3a8381, 1px 1px 0 #3a8381;}
+        </style>
+
+        <div id="footerlink_button">
+                <script src="https://jaytheadventurer.github.io/The-Rainbow-Zone/links.js"></script>
+                <noscript>
+                    <p style="text-align: center;"><a href="#headerlinks">back to top</a><br>This bottom menu uses JS to display the navigation on all pages, so it is easy to update. 
+                    Use the <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Sitemap/index.html">sitemap</a> to navigate if you have JS disabled,<br> and the <a href="">links</a> page if you are interested in buttons.</p>
+                </noscript>
+            </div>
+
+            <script src="https://jaytheadventurer.github.io/The-Rainbow-Zone/freezegifs.js"></script>
+            <noscript>
+                <p style="text-align: center;">We use JS to freeze the links on the page. Please enable JS if you want to freeze or unfreeze gifs.</p>
+            </noscript>
+
+    </body>
+</html>

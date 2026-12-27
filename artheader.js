@@ -14,9 +14,9 @@ document.getElementById('artheader').innerHTML =
     </div>
     <div class="artnav1"><!--Misc art Starts-->
         <p>⋆⁺₊⋆</p>
-        <a href=""><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/misc_art_icon.png" alt="">Miscellaneous</a>
+        <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Misc-Art/index.html"><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/misc_art_icon.png" alt="">Miscellaneous</a>
         <a href=""><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/gift_art_icon.png" alt="">Gift Art</a>
-        <a href=""><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/comic_art_icon.png" alt="">Comics</a>
+        <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Comics/index.html"><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/comic_art_icon.png" alt="">Comics</a>
         <p>⋆⁺₊⋆</p>
     </div>
     
