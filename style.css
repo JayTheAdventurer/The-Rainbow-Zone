@@ -791,7 +791,7 @@ footer p{
   }
 }
 
-  @media only screen and (max-width:1115px){
+@media only screen and (max-width:1115px){
 
     #leftbar { margin-left: auto; width: 27%; }
     #centerbar { width: 75%;}
@@ -812,16 +812,16 @@ footer p{
     .next {right: -37px;}
     .prev, .next a{margin: -50px 0 0 0;}
 
- 
+
     .justifyleft{ text-align: center; width: 100%; height: 100%;}
     .justifyright {width: 0;}
     .justifyright img { width: 0%;}
     .navlist {text-align: center;}
 
-    
-  }
 
-  @media only screen and (max-width:700px){
+}
+
+@media only screen and (max-width:700px){
     .barboxes{display: block;}
     #leftbar {width: 100%; margin: 5px 0px;}
     #centerbar{width: 100%; margin: 5px 0px;}
@@ -854,6 +854,8 @@ footer p{
     .gallerybox{width: 100%; min-width: auto; word-wrap: break-word;} 
     .chatbox{display: grid; place-items: center;} 
     .arttxt p{ font-size: 24px; text-align: center;}
-    
-  }
+
+    .navigation button{margin: 1px;}
+    .navigation a{font-size: 20px;}
+}
 
