@@ -22,14 +22,14 @@
     </head>
 
     <body>
-        <!--Header Starts-->
+        <!--Header Starts
         <div id="headerlinks">
                 
                 <noscript>
                     <p style="text-align: center;">This main menu uses JS to display the navigation on all pages, so it is easy to update. 
                     Use the <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Sitemap/index.html">sitemap</a> to navigate if you have JS disabled.</p>
                 </noscript>
-            </div>
+            </div>-->
 
         <div class="solo-sidebar"> <!--Solo Sidebar Starts begins-->
             <div class="contentbox">  <!--Content Box begins-->
@@ -70,15 +70,17 @@
                         </div>
                     </div>-->
                     <!---->
-                    <div id="gallerybox" class="gallerybox">
-                        <div class="chatbox">
-                            <div id="framecontainer" class="framecontainer">
-                            </div>
-                            <div id="textboxcontainer">
+                    <div id="animationContainer" class="animationContainer">
+                        <div id="gallerybox" class="gallerybox">
+                            <div class="chatbox">
+                                <div id="framecontainer" class="framecontainer">
+                                </div>
+                                <div id="textboxcontainer">
+                                </div>
                             </div>
                         </div>
                     </div>
-                
+                    
                 </div> <!--Box 1 ends-->
             </div><!--Contentbox ends-->
         </div><!--Solo Sidebar ends-->
@@ -91,340 +93,308 @@
             .hide{display: none !important;}
             .textBox span{ opacity: 0;}
             .textBox span.revealed{opacity: 1;}
+
+            .animationContainer{
+                 padding: 10px; /* control the thickness of the gradient "border" */
+                /*background: repeating-linear-gradient(45deg, #FF6B6B 0 10px, #4ECDC4 0 20px);*/
+                mask:
+                    linear-gradient(#000 0 0),
+                    linear-gradient(180deg, #000 50%, #0000 0) content-box 
+                    50% 50% / 200% 200% no-repeat,
+                    linear-gradient(360deg, #000 50%, #0000 0) content-box 
+                    50% 50% / 200% 200% no-repeat;
+                    
+                mask-composite: exclude, add;
+    
+            }
+
+            .maskReveal{
+                animation: maskReveal 0.7s ease-in forwards;
+            }
+            
+            .maskHide{
+                animation: maskHide 0.7s ease-in forwards;
+            }
+
+            @keyframes maskReveal{
+                from{
+                    mask-position: 100% 100%, 0% 0%;
+                }
+                to{
+                    mask-position: 0% 0%, 100% 100%;
+                }
+            }
+
+            @keyframes maskHide{
+                from{
+                    mask-position: 0% 0%, 100% 100%;
+                }
+                to{
+                    mask-position: 100% 100%, 0% 0%;
+                }
+            }
+
+
+            /*
+            .animationContainer:hover{
+                mask-position: 0% 0%, 100% 100%;
+            }*/
             
         </style>
 
-        <script src="https://jaytheadventurer.github.io/The-Rainbow-Zone/textboxEventSystem.js"></script>
-        <script src="https://jaytheadventurer.github.io/The-Rainbow-Zone/revealingText.js"></script>
-        <script src="https://jaytheadventurer.github.io/The-Rainbow-Zone/keypressListener.js"></script>
-        <script src="https://jaytheadventurer.github.io/The-Rainbow-Zone/frameImageChange.js"></script>
+        <!--<script type="text/javascript" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/textboxEventSystem.js"></script>-->
+        <script type="text/javascript" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/revealingText.js"></script>
+        <script type="text/javascript" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/keypressListener.js"></script>
+        <script type="text/javascript" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/frameImageChange.js"></script>
 
         <script>
-            /*
-            class frameChange{
 
-                changeImage(nameInput){
-                    
-                    
-                    if(document.getElementById("framecontainer")){
-                        if(nameInput==="bluestar"||nameInput==="Bluestar"){
-                            console.log(nameInput)
-                            document.getElementById("gallerybox").style.borderColor = "#5ee5d1";
-                            document.getElementById("framecontainer").innerHTML = (`
-                                <img class="freeze" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/bluestar_talking_icon_128_frame.gif" alt="">
-                            `)
-                        }
-                        else if(nameInput==="gabe"||nameInput==="Gabe"){
-                            console.log(nameInput)
-                            document.getElementById("gallerybox").style.borderColor = "#277627";
-                            document.getElementById("framecontainer").innerHTML = (`
-                                <img class="freeze" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/gabe_talking_icon_128_frame.gif" alt="">
-                            `)
-                        }
-                        else if (nameInput==="greenstar"||nameInput==="Greenstar"){
-                            console.log(nameInput)
-                            document.getElementById("gallerybox").style.borderColor = "#5fe18d";
-                            document.getElementById("framecontainer").innerHTML = (`
-                                <img class="freeze" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/greenstar_talking_icon_128_frame.gif" alt="">
-                            `)
-                        }
-                        else if(nameInput==="jay"||nameInput==="Jay"){
-                            console.log(nameInput)
-                            document.getElementById("gallerybox").style.borderColor = "#bc3839";
-                            document.getElementById("framecontainer").innerHTML = (`
-                                <img class="freeze" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/jay_talking_icon_128_frame.gif" alt="">
-                            `)
-                        }
-                        else if(nameInput==="nathan"||nameInput==="Nathan"){
-                            console.log(nameInput)
-                            document.getElementById("gallerybox").style.borderColor = "#6b15a2";
-                            document.getElementById("framecontainer").innerHTML = (`
-                                <img class="freeze" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/nathan_talking_icon_128_frame.gif" alt="">
-                            `)
-                        }
-                        else if(nameInput==="nurse"||nameInput==="Nurse"){
-                            console.log(nameInput)
-                            document.getElementById("gallerybox").style.borderColor = "#ae6584";
-                            document.getElementById("framecontainer").innerHTML = (`
-                                <img class="freeze" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/nurse_talking_icon_128_frame.gif" alt="">
-                            `)
-                        }
-                        else if(nameInput==="sammy"||nameInput==="Sammy"){
-                            console.log(nameInput)
-                            document.getElementById("gallerybox").style.borderColor = "#a46aa5";
-                            document.getElementById("framecontainer").innerHTML = (`
-                                <img class="freeze" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/sammy_talking_icon_128_frame.gif" alt="">
-                            `)
-                        } else{
-                            console.log(nameInput)
-                            document.getElementById("gallerybox").style.border = "2px solid white;";
-                            document.getElementById("framecontainer").innerHTML = (`
-                                <img class="freeze" src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/Headmate Icons/unknown_talking_icon_128_frame.gif" alt="">
-                            `)
-                        }
-                    }
-                    
-
-                }
-            }
-
-            class textBox{
-                constructor({text}){
-                    this.text = text;
-                    this.element = null;
-                    
-                }
-
-                createElement(){
-                    //create a new container
-                    this.element = document.createElement("div");
-                    //give it the class textBox
-                    this.element.classList.add("textBox");
-                    //give it the id textBox
-                    this.element.setAttribute('id', 'textBox');
-                    //set the inner contents to a paragraph and a button
-                    this.element.innerHTML =(`
-                        <p id="textBox_p" class="textBox_p"></p>
-                        <button id="button" class="textBox_button">Next</button>
-                    `)
-
-                    
-                }
-
-                init(container){
-                    //create the textbox
-                    this.createElement();
-                    //add the textbox to the main textbox container
-                    container.appendChild(this.element);
-                    
-                    
-                }
-            }
-
-            class revealingText{
-                constructor(config){
-                    this.element = config.element;
-                    this.text = config.text;
-                    this.speed = config.speed || 70;
-
-                    this.timeout = null;
-                    this.isDone = false;
-
-                    
-                }
-
-                revealOneCharacter(list){
-                    //given a list of chracters, remove the first entry of them
-                    const next = list.splice(0,1)[0];
-                    //if there is an entry in the list that exists
-                    if(next){
-                        //reveal that one character that was removed from the list only
-                        next.span.classList.add("revealed")
-
-                        //if the list still has entries
-                        if(list.length > 0){
-                            //set the timeout to:
-                            this.timeout = setTimeout(() =>{
-                            //reveal the next character in the list, after a given delay
-                            this.revealOneCharacter(list);
-                        }, next.delayAfter) //the delay
-                        }else{
-                            //set the completion flag to true
-                            this.isDone = true;
-                        }
-                    }
-                    
-                }
+        class textBox{
+            constructor({text}){
+                this.text = text;
+                this.element = null;
                 
-                warpToDone(){
-                    //remove the delay for each character appearing
-                    clearTimeout(this.timeout);
-                    //set the flag for the textbox being done to true
-                    this.isDone = true;
-                    //if a span exists
-                    if(document.querySelector("span")){
-                        //for each span in the page
-                        this.element.querySelectorAll("span").forEach(s => {
-                            //reveal all of the spans at the same time
-                            s.classList.add("revealed");
-                        })
-                    }
-                    
-                }
+            }
+
+            createElement(){
+                //create a new container
+                this.element = document.createElement("div");
+                //give it the class textBox
+                this.element.classList.add("textBox");
+                //give it the id textBox
+                this.element.setAttribute('id', 'textBox');
+                //set the inner contents to a paragraph and a button
+                this.element.innerHTML =(`
+                    <p id="textBox_p" class="textBox_p"></p>
+                    <button id="button" class="textBox_button">Next</button>
+                `)
 
                 
-                init(){
-                    let characters = [];
-                    //if the text and the textbox container exist
-                    if(this.text && this.element){
-                        //split the text up and then do this for each character:
-                        this.text.split("").forEach(character =>{
-                            //create a span
-                            let span = document.createElement("span");
-                            //the character is entered into a span
-                            span.textContent = character;
-                            //the span is going to be added to the end of the textbox
-                            this.element.appendChild(span);
-                            //create a new array with the span and the delay speed for each one
-                            characters.push({
-                            span,
-                            delayAfter: character === " " ? 0 : this.speed //use a delay of 0 if there is a space, otherwise use the given speed
-                             })
-                        })
-                    }
-                    //then run the function that reveals the span characters one by one
-                    this.revealOneCharacter(characters);
-                }
             }
 
-            class KeypressListener{
-                constructor(keycode, callback){
+            init(container){
+                //create the textbox
+                this.createElement();
+                //add the textbox to the main textbox container
+                container.appendChild(this.element);
+                
+                
+            }
+        }
 
-                    let keySafe = true;
-
-                    this.keyDownFunction = function(event){
-                        //if the event equals the keycode entered 
-                        if (event.code === keycode){
-                            //and if keysafe is true
-                            if(keySafe){
-                                keySafe = false;
-                                //run the function in the callback method
-                                callback();
-                            }
-                        }
-                    }
-                    this.keyUpFunction = function (event){
-                        if(event.code === keycode){
-                            keySafe = true;
-                        }
-                    }
-                    
-                    //add event listeners for the keydown and keyup functions
-                    document.addEventListener("keydown", this.keyDownFunction);
-                    document.addEventListener("keyup", this.keyUpFunction);
-                }
-
-                //remove the event listeners to avoid the key firing off every time someone holds it down
-                unbind(){
-                    document.removeEventListener("keydown", this.keyDownFunction);
-                    document.removeEventListener("keyup", this.keyUpFunction);
-                }
+        class textBoxEvent{
+            constructor(){
+                this.textbox = document.getElementById("textboxcontainer");
+                this.image = new frameChange();
             }
 
-            class textBoxEvent{
-                constructor(){
-                    this.textbox = document.getElementById("textboxcontainer");
-                    this.image = new frameChange();
-                }
+            newText(textInput){
+                //create a new textbox using a text input
+                let newtext = new textBox({text: textInput});
+                //create the element textBox and add it to the main textbox container 
+                newtext.init(document.querySelector('#textboxcontainer'))
 
-                newText(textInput){
-                    //create a new textbox using a text input
-                    let newtext = new textBox({text: textInput});
-                    //create the element textBox and add it to the main textbox container 
-                    newtext.init(document.querySelector('#textboxcontainer'))
+                
+            }
 
-                    
+            init(imageNext){
+                //if the first element in the textbox container exists
+                if(this.textbox.firstElementChild){
+                    //show only that first element in the container
+                    this.textbox.firstElementChild.classList.add("show"); 
+                    //change the image frame to the next one
+                    this.image.changeImage(imageNext);
                 }
                 
-                init(imageNext){
-                    //if the first element in the textbox container exists
-                    if(this.textbox.firstElementChild){
-                        //show only that first element in the container
-                        this.textbox.firstElementChild.classList.add("show"); 
-                        //change the image frame to the next one
-                        this.image.changeImage(imageNext);
-                    }
-                    
-                }
-
             }
 
-            class textboxEventHandler{
+        }
 
-                constructor(input){
+
+        class textboxEventHandler{
+
+            constructor(){
+                this.eventLoopIndex = 0;
+                this.eventCounter = 0;
+                this.textbox = document.getElementById("textboxcontainer");
+                this.box = this.textbox.children;
+                this.isTextBoxDone = false;
+                this.isEventDone = false;
+                //create a new class instance
+                this.initialize = new textBoxEvent();
+                this.input = [];
+                this.inputLine = [];  
+            }
+
+            animationReveal(){
+                document.getElementById("animationContainer").classList.add("maskReveal");
+            }
+            animationHide(){
+                document.getElementById("animationContainer").classList.add("maskHide");
+            }
+
+            async eventHandle(inputInfoArray){
+                this.inputLine = inputInfoArray;
+                if(this.inputLine.length === this.eventCounter){
+                    return
+                }
+                
+                if(this.isEventDone === false){
+                    await this.startTextboxEvent(this.inputLine[this.eventCounter]);
+                    this.eventCounter++;
+                    console.log("check");
+                    console.log(this.isEventDone)
+                    
+                }
+              
+                
+                if(this.isEventDone === true){
+                    console.log("check cleared")
+                    await this.startTextboxEvent(this.inputLine[this.eventCounter])
+                    this.eventCounter++;
+                    this.isEventDone = false;
+                    this.eventHandle();
+                    
+                }
+                    
+                        
+
+                
+            }
+            
+            startTextboxEvent(inputInfo){
+                
+                this.input = inputInfo;
+
+                //at the start of the loop
+                if(this.eventLoopIndex === 0 && this.isTextBoxDone === false){
+                    
+                    /*    //for each string in the array
+                    for(let count = 0; count < input.length; count++){
+                        //create textboxes for each string in the array
+                        initialize.newText(this.string[count]);
+                        
+                    }*/
+                    console.log("beginning of loop");
+                    this.isEventDone = false;
+
+                    //for each string in the input list
+                    this.input.forEach(index =>{
+                        
+                    })
+
+                    //create a textbox using the current index of the loop
+                    this.initialize.newText(this.input[this.eventLoopIndex].string);
+
+                    this.animationReveal();
+                        //show first textbox
+                    this.initialize.init(this.input[this.eventLoopIndex].imageKey);
+
+                    
+                    
+                    
+                }
+                //checks how many children are left in the container
+                console.log(this.box)
+               
+                //if the input exists
+                if(this.input[this.eventLoopIndex]){
+                    //create a new instance of revealing text
+                    this.initializeTextReveal = new revealingText({
+                        element: document.querySelector(".textBox_p"),
+                        text:  this.input[this.eventLoopIndex].string
+                    })
+                }
+
+                //if the user gets to the last text box and the button is still on the screen
+                /*if (this.textbox.children.length === 1) {
+                        //change the text in the button to say "Done"
+                        document.getElementById("button").textContent = "Done";
+                        
+                }*/
+                //if the user gets past all of the textboxes
+                if(this.textbox.children.length === 0 && this.eventLoopIndex === this.input.length){
                     this.eventLoopIndex = 0;
-                    this.textbox = document.getElementById("textboxcontainer");
-                    this.box = this.textbox.children;
+                    this.TBinit()
+                    console.log(this.isEventDone)
+                    //hide the textbox
+                    this.animationHide();
+                    
+                }
+
+                //show next textbox start
+                this.showNextTextBox = function(){
+                    
+                    //if the user clicks enough to get to the end of the textboxes
+                    if(this.eventLoopIndex === this.input.length){
+                        this.TBinit()
+                        return 
+                    }
+                    //if the user gets to the end of the textboxes and there are none left
+                    if(this.textbox.firstElementChild === null){
+                        this.TBinit()
+                        return
+                    }
+                    
+                    //reset the textbox progression flag
                     this.isTextBoxDone = false;
 
-                    this.input = input;  
-                }
+                    //remove the textbox in the list
+                    this.textbox.firstElementChild.remove();
+                    //increase the index, selecting the next textbox to show
+                    this.eventLoopIndex += 1;
 
-                startEvent(){
-                    
-                    //create a new class instance
-                    const initialize = new textBoxEvent();
-
-                    //at the start of the loop
-                    if(this.eventLoopIndex === 0 && this.isTextBoxDone === false){
-                        
-                        console.log("beginning of loop");
-
-                        //for each string in the input list
-                        this.input.forEach(string =>{
-                            //create a textbox using the current index of the loop
-                            initialize.newText(this.input[this.eventLoopIndex].string);
-                        })
-                            //show first textbox
-                        initialize.init(this.input[this.eventLoopIndex].imageKey);
-                        
-                        
+                    if(this.eventLoopIndex < this.input.length){
+                        //create a textbox using the current index of the loop
+                        this.initialize.newText(this.input[this.eventLoopIndex].string);
                     }
-                    //checks how many children are left in the container
-                    console.log(this.box)
                     
-                    //if the input exists
+
                     if(this.input[this.eventLoopIndex] != undefined){
-                        //create a new instance of revealing text
-                        this.initializeTextReveal = new revealingText({
-                            element: document.querySelector(".textBox_p"),
-                            text:  this.input[this.eventLoopIndex].string
-                        })
+                        //show the next textbox and change the image frame to the next one
+                        this.initialize.init(this.input[this.eventLoopIndex].imageKey);
                     }
 
-                    //if the user gets to the last text box and the button is still on the screen
-                    if (this.textbox.children.length === 1) {
-                            //change the text in the button to say "Done"
-                            document.getElementById("button").textContent = "Done";
-                    }
+                    console.log(this.box.length)
                     
-                    //show next textbox start
-                    this.showNextTextBox = function(){
+                    //start over (don't forget to put the input in!)
+                    this.startTextboxEvent(this.input);
+                }//show next textbox ends
+
+
+                //create a new keypress listener that will only register single button presses, not when the key is held down
+                this.actionListener = new KeypressListener("Enter", ()=>{
+                    console.log("enter");
+
+                    //if the text reveal is done, but the box progression is false
+                    if(this.textbox.firstElementChild && this.initializeTextReveal.isDone === true && this.isTextBoxDone === false){
+                        //set it to true
+                        this.isTextBoxDone = true;
+                        //show the next textbox
+                        this.showNextTextBox();
+
+                        //if the text reveal is done and the box progression is done
+                    }else if(this.textbox.firstElementChild && this.initializeTextReveal.isDone === true && this.isTextBoxDone ===true){
+                        //show the next textbox
+                        this.showNextTextBox();
+                    }else{
+                        //otherwise, instantly progress the text to the end of the reveal sequence
+                        this.initializeTextReveal.warpToDone();
                         
-                        //if the user clicks enough to get to the end of the textboxes
-                        if(this.eventLoopIndex === this.input.length){
-                            return //end the function
-                        }
-                        //if the user gets to the end of the textboxes and there are none left
-                        if(this.textbox.firstElementChild === null){
-                            return //end the function
-                        }
-
-                        //reset the textbox progression flag
-                        this.isTextBoxDone = false;
-                        //remove the textbox in the list
-                        this.textbox.firstElementChild.remove();
-                        //increase the index, selecting the next textbox to show
-                        this.eventLoopIndex += 1;
-
-                        if(this.input[this.eventLoopIndex] != undefined){
-                            //show the next textbox and change the image frame to the next one
-                            initialize.init(this.input[this.eventLoopIndex].imageKey);
-                        }
-
-                        console.log(this.box.length)
-
-                        //start over (don't forget to put the input in!)
-                        this.startEvent();
-                    }//show next textbox ends
-
-
-                    //create a new keypress listener that will only register single button presses, not when the key is held down
-                    this.actionListener = new KeypressListener("Enter", ()=>{
-                        console.log("enter");
+                    }
+                    //remove the listener once we're done with the keypress
+                    this.actionListener.unbind();
+                    
+                })
+                
+                if(this.textbox.querySelector("button")){
+                    //on click for all button elements tagged with the id "button"
+                    this.textbox.querySelector("button").addEventListener("click", () =>{
 
                         //if the text reveal is done, but the box progression is false
                         if(this.textbox.firstElementChild && this.initializeTextReveal.isDone === true && this.isTextBoxDone === false){
+                            //set it to true
+                            this.isTextBoxDone = true;
                             //show the next textbox
                             this.showNextTextBox();
 
@@ -435,52 +405,72 @@
                         }else{
                             //otherwise, instantly progress the text to the end of the reveal sequence
                             this.initializeTextReveal.warpToDone();
-                            
                         }
-                        //remove the listener once we're done with the keypress
-                        this.actionListener.unbind();
-                        
                     })
-                    
-                    if(this.textbox.querySelector("button")){
-                        //on click for all button elements tagged with the id "button"
-                        this.textbox.querySelector("button").addEventListener("click", () =>{
+                }
+                
+                //do this first:
+                //sequentially reveal each letter of the text input
+                this.initializeTextReveal.init()
+                
 
-                            //if the text reveal is done, but the box progression is false
-                            if(this.textbox.firstElementChild && this.initializeTextReveal.isDone === true && this.isTextBoxDone === false){
-                                //set it to true
-                                this.isTextBoxDone = true;
-                                //show the next textbox
-                                this.showNextTextBox();
+            } //startEvent() ends
 
-                                //if the text reveal is done and the box progression is done
-                            }else if(this.textbox.firstElementChild && this.initializeTextReveal.isDone === true && this.isTextBoxDone ===true){
-                                //show the next textbox
-                                this.showNextTextBox();
-                            }else{
-                                //otherwise, instantly progress the text to the end of the reveal sequence
-                                this.initializeTextReveal.warpToDone();
-                            }
-                        })
-                    }
-                    
-                    //do this first:
-                    //sequentially reveal each letter of the text input
-                    this.initializeTextReveal.init()
 
-                } //startEvent() ends
-                    
-            }//textboxEventHandler() ends */
+            TBinit(){
+                
+                return Promise.resolve(this.isEventDone = true)
+                
+                
+            }
+           
+                
+        }//textboxEventHandler() ends
+
+            
 
             var textInput = [
                 {string: "Hello.", imageKey: "greenstar"},
                 {string: "How are you? It is a fine day today.", imageKey: "greenstar"},
                 {string: "My name is Greenstar. I live in the Dreamscape with my family.", imageKey:"greenstar"},
                 {string: "I'm Sammy!", imageKey: "sammy"}
+            ] 
+            
+            var textInput1 = [
+                {string: "good evening.", imageKey:"nathan"},
+                {string: "My name is Nathan.", imageKey: "nathan"}
             ]
-            const messagesList = new textboxEventHandler(textInput);
-           
-            messagesList.startEvent();
+
+            var txt =[
+                textInput,
+                textInput1
+            ]
+            const messagesList = new textboxEventHandler();
+            messagesList.eventHandle(txt)
+            
+            
+             
+            /*
+            const run = async function eventRun(inputInfo){
+                
+                
+                
+                await messagesList.startEvent(inputInfo);
+
+                if(messagesList.isEventDone === true){
+                    
+                }else{
+
+                }
+                
+
+            }
+            run(textInput);
+
+            textInput=[
+                {string: "good evening.", imageKey:"nathan"}
+            ]
+            run(textInput);*/
   
         </script>
         <noscript>
@@ -488,14 +478,14 @@
                 the Rainbow Zone in it's intended form.
             </p><br><br>
         </noscript>
-
+        <!--
         <div id="footerlink_button">
                 <script src="https://jaytheadventurer.github.io/The-Rainbow-Zone/links.js"></script>
                 <noscript>
                     <p style="text-align: center;"><a href="#headerlinks">back to top</a><br>This bottom menu uses JS to display the navigation on all pages, so it is easy to update. 
                     Use the <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Sitemap/index.html">sitemap</a> to navigate if you have JS disabled,<br> and the <a href="">links</a> page if you are interested in buttons.</p>
                 </noscript>
-            </div>
+        </div>-->
 
             <script src="https://jaytheadventurer.github.io/The-Rainbow-Zone/freezegifs.js"></script>
             <noscript>

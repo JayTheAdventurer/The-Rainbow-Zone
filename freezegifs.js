@@ -37,6 +37,7 @@ function resumegifs() {
 }
 //Runs at startup to check if the stored data is set to freeze or unfreeze gifs, reduced motion flag added to check.
 (function(){
+    imageListener();
     const isReduced = window.matchMedia(`(prefers-reduced-motion: reduce)`) === true || window.matchMedia(`(prefers-reduced-motion: reduce)`).matches === true;
     if(!!isReduced){
         setGif('freezegif');
@@ -52,3 +53,16 @@ function resumegifs() {
     }
     
 })();
+function imageListener(){
+    document.querySelector(".freeze").addEventListener("load", ()=> {
+        if(localStorage.getItem('freeze')==='"freezegif"'){
+            var x = document.querySelectorAll('.freeze img, img.freeze');
+            for(var i=0; i<x.length; i++) {
+                x[i].src = x[i].src.slice(0, -3) + 'png' ;}
+        }else{
+            var x = document.querySelectorAll('.freeze img, img.freeze'); 
+            for(var i=0; i<x.length; i++) {
+                x[i].src = x[i].src.slice(0, -3) + 'gif' ;}
+        }
+    })
+}

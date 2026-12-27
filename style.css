@@ -782,7 +782,7 @@ footer p{
 
 /*Rules*/
 @media screen and (prefers-reduced-motion: reduce) {
- .topmenu, .textwave{
+ .topmenu a, .topmenu h2, .textwave{
     animation: none !important;
     opacity: 1 !important;
     transform: none !important;

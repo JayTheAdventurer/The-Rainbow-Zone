@@ -16,6 +16,7 @@ document.getElementById('artheader').innerHTML =
         <p>⋆⁺₊⋆</p>
         <a href=""><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/misc_art_icon.png" alt="">Miscellaneous</a>
         <a href=""><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/gift_art_icon.png" alt="">Gift Art</a>
+        <a href=""><img src="https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/comic_art_icon.png" alt="">Comics</a>
         <p>⋆⁺₊⋆</p>
     </div>
     
