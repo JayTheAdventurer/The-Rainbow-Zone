@@ -517,7 +517,9 @@ justifyleft{width: 50%;}
 .arttxt{display: flex; flex-direction: column; text-align: left; padding: 0px 10px;}
 .arttxt p{font-size: 28px; line-height: 1.2; font-weight: 600;}
 
-
+.navigation{display: flex; flex-direction: row; justify-content: center;}
+.navigation button{background-color: var(--link--visited); text-align: center;  padding: 5px; margin: 5px; cursor: pointer; border-color: var(--text--footer); border-radius: 7px;}
+.navigation a{ color: var(--text--footer); text-decoration: none; font-family: 'PixelifySans'; font-size: 25px; font-weight: 900; text-shadow: -1px -1px 0 #3a8381, 1px -1px 0 #3a8381,-1px 1px 0 #3a8381, 1px 1px 0 #3a8381;}
 
 
 /*Header*/
