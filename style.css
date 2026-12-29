@@ -504,7 +504,7 @@ justifyleft{width: 50%;}
 /*Personal Art Gallery Styling*/
 #hiddentxt{display: none;}
 
-.gallerybox{background-color: rgb(0, 0, 0, 0.3); border: 2px solid #bc3839; margin: 10px 0px;}
+.gallerybox{display: grid; justify-content: center; background-color: rgb(0, 0, 0, 0.3); border: 2px solid #bc3839; margin: 10px 0px;}
 .imgbox{display: grid; place-items: center; max-width: 800px; padding: 10px;}
 .imgbox img{width: 100%; margin: auto;}
 .imggridbox{display: flex;}
