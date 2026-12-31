@@ -522,6 +522,28 @@ justifyleft{width: 50%;}
 .navigation a{ color: var(--text--footer); text-decoration: none; font-family: 'PixelifySans'; font-size: 25px; font-weight: 900; text-shadow: -1px -1px 0 #3a8381, 1px -1px 0 #3a8381,-1px 1px 0 #3a8381, 1px 1px 0 #3a8381;}
 
 
+/*Multi-comic gallery styling*/
+.comic{transform: translateY(-2px);}
+.comicnav{display: flex; flex-direction: row;}
+.navbox{display: flex; align-items: center; margin: 0px 5px;}
+
+.prevArrow, .nextArrow{font-size: 50px; margin: 4px 2px; cursor: url("https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/cursor hover.gif"), auto !important;}
+.prevArrow:hover, .nextArrow:hover{color: var(--text--footer); transform: translateY(-2px);}
+
+.dotNav{height: 15px; width: 15px; margin: 4px 2px; background-color: var(--text--footer); border-radius: 50%; display: inline-block; transition: background-color 0.6s ease;}
+.dotActive {background-color: var(--title-color);}
+
+/* Fading animation */
+.imgFade {
+animation-name: imgFade;
+animation-duration: 1s;
+}
+
+@keyframes imgFade {
+from {opacity: .4} 
+to {opacity: 1}
+}
+
 /*Header*/
 
 .topmenu{

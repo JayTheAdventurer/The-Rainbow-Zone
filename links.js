@@ -31,7 +31,7 @@ document.getElementById('headerlinks').innerHTML =
                                 <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Comics/index.html">Comics</a>
                                 <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Misc-Art/index.html">Miscellaneous</a>
                                 <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Gift-Art/index.html">Gift Art</a>
-
+                                <h2 style"font-size: 9px;">⋆⁺₊⋆</h2>
                                 <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Bluestar</a>
                                 <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Gabe-Art/index.html">Gabe</a>
                                 <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Greenstar-Art/index.html">Greenstar</a>
