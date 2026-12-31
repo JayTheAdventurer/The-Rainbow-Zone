@@ -32,13 +32,13 @@ document.getElementById('headerlinks').innerHTML =
                                 <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Misc-Art/index.html">Miscellaneous</a>
                                 <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Gift-Art/index.html">Gift Art</a>
 
-                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Bluestar Art</a>
-                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Gabe-Art/index.html">Gabe Art</a>
-                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Greenstar-Art/index.html">Greenstar Art</a>
-                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Jay-Art/index.html">Jay Art</a>
-                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Nathan-Art/index.html">Nathan Art</a>
-                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Nurse-Art/index.html">Nurse Art</a>
-                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Sammy-Art/index.html">Sammy Art</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Bluestar</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Gabe-Art/index.html">Gabe</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Greenstar-Art/index.html">Greenstar</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Jay-Art/index.html">Jay</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Nathan-Art/index.html">Nathan</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Nurse-Art/index.html">Nurse</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Sammy-Art/index.html">Sammy</a>
                             </div>
                         </div>
                         <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/">UI/UX</a>
