@@ -622,6 +622,35 @@ justifyleft{width: 50%;}
 /* Show the dropdown menu on hover */
 .dropdown:hover .dropdown-content {display: block;}
 
+/* Style the nested dropdown menu */
+.nested-dropdown {
+    position: relative;
+}
+
+/* Style the nested dropdown menu items */
+.nested-dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #d0e7f2;
+    min-width: 160px;
+    left: 100%;
+    top: 0;
+    z-index: 1;
+}
+
+/*Styling the links in the dested dropdown menu*/
+.nested-dropdown-content a{
+    border: 4px double var(--tritone-1);
+    border-radius: 2px;
+    margin: 5px;
+}
+
+/* Show the nested dropdown menu when hovering over the parent item */
+.nested-dropdown:hover
+    .nested-dropdown-content {
+    display: block;
+}
+
 .topmenu a:not(:last-child)::after{
     border-right: 0px;
 }

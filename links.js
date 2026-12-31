@@ -24,7 +24,23 @@ document.getElementById('headerlinks').innerHTML =
                     <div class="dropdown-content">
                         <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/index.html">Main Gallery</a>
                         <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/">Pixel Art</a>
-                        <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/index.html">Self Art</a>
+                        
+                        <div class="nested-dropdown">
+                            <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/index.html">Self Art ➤</a>
+                            <div class="nested-dropdown-content">
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Comics</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Miscellaneous</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Gift Art</a>
+
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Bluestar Art</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Gabe-Art/index.html">Gabe Art</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Greenstar-Art/index.html">Greenstar Art</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Jay-Art/index.html">Jay Art</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Nathan-Art/index.html">Nathan Art</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Nurse-Art/index.html">Nurse Art</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Sammy-Art/index.html">Sammy Art</a>
+                            </div>
+                        </div>
                         <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/">UI/UX</a>
                         <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/">OC's</a>
                         <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/">Stickers</a>
