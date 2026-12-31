@@ -28,9 +28,9 @@ document.getElementById('headerlinks').innerHTML =
                         <div class="nested-dropdown">
                             <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/index.html">Self Art ➤</a>
                             <div class="nested-dropdown-content">
-                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Comics</a>
-                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Miscellaneous</a>
-                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Gift Art</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Comics/index.html">Comics</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Misc-Art/index.html">Miscellaneous</a>
+                                <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Gift-Art/index.html">Gift Art</a>
 
                                 <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Bluestar-Art/index.html">Bluestar Art</a>
                                 <a href="https://jaytheadventurer.github.io/The-Rainbow-Zone/Pages/Gallery/Self-Art/Gabe-Art/index.html">Gabe Art</a>
