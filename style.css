@@ -528,7 +528,7 @@ justifyleft{width: 50%;}
 .navbox{display: flex; align-items: center; margin: 0px 5px;}
 
 .prevArrow, .nextArrow{font-size: 50px; margin: 4px 2px; cursor: url("https://jaytheadventurer.github.io/The-Rainbow-Zone/Assets/UI-UX/cursor hover.gif"), auto !important;}
-.prevArrow:hover, .nextArrow:hover{color: var(--text-color-3); transform: translateY(-2px);}
+.prevArrow:hover, .nextArrow:hover{color: var(--text-footer-2); transform: translateY(-2px);}
 
 .dotNav{height: 15px; width: 15px; margin: 4px 2px; background-color: var(--title-color); border-radius: 50%; display: inline-block; transition: background-color 0.6s ease;}
 .dotActive {background-color: var(--text--footer);}
